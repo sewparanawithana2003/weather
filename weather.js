@@ -1,0 +1,1 @@
+// Placeholder script (future: fetch weather data here)
